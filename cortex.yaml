@@ -2,7 +2,7 @@ openapi: 3.0.1
 info:
   title: Kraken Homebrew Tap Formulae Service
   description: Homebrew tap formulae distributing Kraken CLI tools (kraken-cli, ktdb, ka-chow-cli)
-  x-cortex-tag: platform-tooling/homebrew-tap/homebrew-tap
+  x-cortex-tag: platform-tooling/homebrew-tap/formulae
   x-cortex-type: service
   x-cortex-git:
     github:
