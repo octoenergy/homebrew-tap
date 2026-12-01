@@ -1,0 +1,40 @@
+openapi: 3.0.1
+info:
+  title: Kraken Homebrew Tap Formulae Service
+  description: Homebrew tap formulae distributing Kraken CLI tools (kraken-cli, ktdb, ka-chow-cli)
+  x-cortex-tag: platform-tooling/homebrew-tap/formulae
+  x-cortex-type: service
+  x-cortex-git:
+    github:
+      alias: octoenergy
+      repository: octoenergy/homebrew-tap
+  x-cortex-owners:
+    - name: team-platform-experience
+      type: group
+      provider: CORTEX
+  x-cortex-slack:
+    channels:
+      - id: C0853EG15S7
+        description: "x-requests-channel"
+        notificationsEnabled: true
+      - id: C0853HWRHKL
+        description: "x-monitoring-alerts-channel"
+        notificationsEnabled: false
+  x-cortex-relationships:
+    - type: ktl-product-hierarchy
+      sources:
+        - tag: platform-tooling/homebrew-tap
+  x-cortex-circle-ci:
+    projects:
+      - alias: github/octoenergy
+        projectSlug: github/octoenergy/homebrew-tap
+  x-cortex-groups:
+    - service
+    - type_configuration_set
+    - platform
+    - platform_experience
+    - homebrew_tap
+  x-cortex-custom-metadata:
+    data-classification:
+      value: Internal
+      description: "Confidential, Internal or Public"
