@@ -46,9 +46,9 @@ class KrakenCli < Formula
 
   desc "Tools for Kraken Tech"
   homepage "https://github.com/octoenergy/kraken-cli/"
-  url "https://nexus.ktl.net/repository/pypi-kraken-private/packages/kraken-cli/2026.12.1/kraken_cli-2026.12.1.tar.gz",
+  url "https://nexus.ktl.net/repository/pypi-kraken-private/packages/kraken-cli/2026.12.2/kraken_cli-2026.12.2.tar.gz",
       using: CustomCurlDownloadStrategy
-  sha256 "16b94c45bdfdf7d6ead909d017331a26493f400bfed13b8101450bae60c35ce8"
+  sha256 "39503f21c52b988fd453acabc95d9205a48d3f969b04454189ae2ff81a79dd44"
   head "https://github.com/octoenergy/kraken-cli.git", branch: "main"
 
   livecheck do
