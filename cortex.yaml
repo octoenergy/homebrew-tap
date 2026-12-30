@@ -34,6 +34,14 @@ info:
     - platform
     - platform_experience
     - homebrew_tap
+    - no_apm
+    - no_aws
+    - no_dashboards
+    - no_runbooks
+  x-cortex-link:
+    - name: Documentation
+      type: documentation
+      url: https://github.com/octoenergy/homebrew-tap#readme
   x-cortex-custom-metadata:
     data-classification:
       value: Internal
